@@ -54,7 +54,7 @@ export const works = [
     start: '2020',
     end: '2021',
     description:
-      'I focused on front-end development tasks and gained practical experience creating projects using Vue.js',
+      'I focused on front-end development tasks and gained practical experience creating projects using Vue.js.',
   },
 ];
 
@@ -63,14 +63,14 @@ export const educations = [
     school: 'Indraprasta PGRI University',
     start: '2022',
     end: null,
-    description: "Bachelor's degree in Informatics Engineering",
+    description: "Bachelor's degree in Informatics Engineering.",
   },
   {
     school: 'SMK Taruna Bhakti',
     start: '2018',
     end: '2021',
     description:
-      'Studied software engineering with a focus on programming and software development',
+      'Studied software engineering with a focus on programming and software development.',
   },
 ];
 
@@ -87,21 +87,21 @@ export const projects = [
     title: 'Inspiry',
     url: 'https://www.inspiryconsultant.com',
     description:
-      'A business consultant company website included a tracking certification feature',
+      'A business consultant company website included a tracking certification feature.',
     techtStacks: ['Full Stack Developer', 'Typescript', 'Next.js', 'Node.js'],
   },
   {
     title: 'WMS',
     url: 'https://wms.neelo.id',
     description:
-      'A warehouse management system for efficient inventory tracking, orders, and logistics',
+      'A warehouse management system for efficient inventory tracking, orders, and logistics.',
     techtStacks: ['Frontend Developer', 'Typescript', 'Next.js', 'Node.js'],
   },
   {
     title: 'Trello Clone',
     url: null,
     description:
-      'A Trello-inspired web app for streamlined task management and collaboration',
+      'A Trello-inspired web app for streamlined task management and collaboration.',
     techtStacks: ['Side Project', 'Typescript', 'Next.js'],
   },
 ];

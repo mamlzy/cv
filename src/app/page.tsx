@@ -18,7 +18,7 @@ export default function Home() {
             <h1 className='text-2xl font-bold'>Imam Alfarizi Syahputra</h1>
             <p className='max-w-md text-pretty font-mono text-sm text-muted-foreground'>
               Full Stack Developer with a passion for staying updated with the
-              latest technologies
+              latest technologies.
             </p>
             <p className='text-xs text-muted-foreground'>
               <Link

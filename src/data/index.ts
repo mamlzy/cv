@@ -49,7 +49,7 @@ export const works = [
     start: '2022',
     end: null,
     description:
-      'Design and build web applications from concept to production: business systems with TanStack Start, company websites with Next.js, and Node.js on the back end.',
+      'Design and build web applications from concept to production: B2B SaaS products with TanStack Start, company websites with Next.js, and Node.js on the back end.',
   },
   {
     company: 'Automate.id',

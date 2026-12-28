@@ -49,7 +49,7 @@ export const works = [
     start: '2022',
     end: null,
     description:
-      'Design and build web applications from concept to production, with React and Next.js on the front end and Node.js on the back end.',
+      'Design and build web applications from concept to production: systems and SaaS products with TanStack Start, company websites with Next.js, and Node.js on the back end.',
   },
   {
     company: 'Automate.id',
@@ -102,7 +102,12 @@ export const projects = [
     url: 'https://wms.neelo.id',
     description:
       'Warehouse management system for tracking inventory, orders and logistics.',
-    techStacks: ['Frontend Developer', 'TypeScript', 'Next.js', 'Node.js'],
+    techStacks: [
+      'Frontend Developer',
+      'TypeScript',
+      'TanStack Start',
+      'Node.js',
+    ],
   },
   {
     title: 'Trello Clone',

@@ -67,9 +67,9 @@ export default function Home() {
         <section className='space-y-3'>
           <h2 className='text-xl font-bold'>About</h2>
           <p className='font-mono text-sm text-pretty text-muted-foreground'>
-            I build web applications end to end with TypeScript. On the front
-            end I work with React, and TanStack Start is the framework I reach
-            for most these days, alongside Next.js. On the back end I use
+            I build web applications end to end with TypeScript and React. I use
+            TanStack Start for systems and SaaS products, and Next.js for
+            company websites where SEO matters. On the back end I work with
             Node.js and SQL. I have worked as a Full Stack Developer since 2022,
             taking projects from concept to production.
           </p>

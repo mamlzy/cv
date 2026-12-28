@@ -68,10 +68,11 @@ export default function Home() {
           <h2 className='text-xl font-bold'>About</h2>
           <p className='font-mono text-sm text-pretty text-muted-foreground'>
             I build web applications end to end with TypeScript and React. I use
-            TanStack Start for B2B SaaS products like warehouse management
-            systems, and Next.js for company websites where SEO matters. On the
-            back end I work with Node.js and SQL. I have worked as a Full Stack
-            Developer since 2022, taking projects from concept to production.
+            TanStack Start for B2B SaaS products like warehouse and logistics
+            management systems, and Next.js for company websites where SEO
+            matters. On the back end I work with Node.js and SQL. I have worked
+            as a Full Stack Developer since 2022, taking projects from concept
+            to production.
           </p>
         </section>
 

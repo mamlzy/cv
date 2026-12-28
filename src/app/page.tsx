@@ -95,7 +95,7 @@ export default function Home() {
                 </span>
               </div>
               <h4 className='font-mono text-sm leading-none'>{work.role}</h4>
-              <p className='mt-2 text-pretty font-mono text-xs text-muted-foreground'>
+              <p className='text-pretty font-mono text-xs text-muted-foreground'>
                 {work.description}
               </p>
             </div>
@@ -113,7 +113,7 @@ export default function Home() {
                   {education.start} - {education.end || 'Present'}
                 </span>
               </div>
-              <p className='mt-2 text-pretty font-mono text-xs text-muted-foreground'>
+              <p className='text-pretty font-mono text-xs text-muted-foreground'>
                 {education.description}
               </p>
             </div>

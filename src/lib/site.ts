@@ -2,7 +2,7 @@ import { educations, skills, socialMedias, works } from '@/data';
 
 export const site = {
   // Canonical, Open Graph, sitemap and robots URLs all derive from this.
-  url: 'https://cv-gdpw.vercel.app',
+  url: 'https://www.mamlzy.id',
   name: 'Imam Alfarizi Syahputra',
   jobTitle: 'Full Stack Developer',
   title: 'Imam Alfarizi Syahputra - Full Stack Developer',

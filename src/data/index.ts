@@ -1,36 +1,41 @@
-import { GitHubLogoIcon, LinkedInLogoIcon } from '@radix-ui/react-icons';
-import { MailIcon } from 'lucide-react';
-import { FaGitlab, FaInstagram, FaXTwitter } from 'react-icons/fa6';
+import {
+  IconBrandGithub,
+  IconBrandGitlab,
+  IconBrandInstagram,
+  IconBrandLinkedin,
+  IconBrandX,
+  IconMail,
+} from '@tabler/icons-react';
 
 export const socialMedias = [
   {
     title: 'Email',
-    Icon: MailIcon,
+    Icon: IconMail,
     url: 'mailto:imam.alfarizi.777@gmail.com',
   },
   {
     title: 'Github',
-    Icon: GitHubLogoIcon,
+    Icon: IconBrandGithub,
     url: 'https://github.com/mamlzy',
   },
   {
     title: 'Gitlab',
-    Icon: FaGitlab,
+    Icon: IconBrandGitlab,
     url: 'https://gitlab.com/mamlzy',
   },
   {
     title: 'LinkedIn',
-    Icon: LinkedInLogoIcon,
+    Icon: IconBrandLinkedin,
     url: 'https://www.linkedin.com/in/mamlzy',
   },
   {
     title: 'X',
-    Icon: FaXTwitter,
+    Icon: IconBrandX,
     url: 'https://twitter.com/mamlzy',
   },
   {
     title: 'Instagram',
-    Icon: FaInstagram,
+    Icon: IconBrandInstagram,
     url: 'https://www.instagram.com/mamlzy',
   },
 ];

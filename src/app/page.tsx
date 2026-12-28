@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { educations, projects, skills, socialMedias, works } from '@/data';
-import { GlobeIcon } from 'lucide-react';
+import { IconWorld } from '@tabler/icons-react';
 import Me from 'public/me.jpeg';
 
 import { cn } from '@/lib/utils';
@@ -26,7 +26,7 @@ export default function Home() {
                 target='_blank'
                 className='flex items-center hover:underline'
               >
-                <GlobeIcon className='mr-1 size-3' /> Depok, Jawa Barat,
+                <IconWorld className='mr-1 size-3' /> Depok, Jawa Barat,
                 Indonesia
               </Link>
             </p>

@@ -1,0 +1,45 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "tabWidth": 2,
+  "semi": true,
+  "singleQuote": true,
+  "jsxSingleQuote": true,
+  "trailingComma": "es5",
+  "sortTailwindcss": {
+    "stylesheet": "./src/app/globals.css",
+    "functions": ["cn", "clsx", "cva"]
+  },
+  "sortImports": {
+    "newlinesBetween": false,
+    "customGroups": [
+      { "groupName": "react", "elementNamePattern": ["react", "react/**"] },
+      { "groupName": "next", "elementNamePattern": ["next", "next/**"] },
+      { "groupName": "data", "elementNamePattern": ["@/data", "@/data/**"] },
+      { "groupName": "lib", "elementNamePattern": ["@/lib/**"] },
+      { "groupName": "components", "elementNamePattern": ["@/components/**"] }
+    ],
+    "groups": [
+      "builtin",
+      "react",
+      "next",
+      "external",
+      { "newlinesBetween": true },
+      "data",
+      "lib",
+      "components",
+      "internal",
+      ["parent", "sibling", "index"],
+      "unknown"
+    ]
+  },
+  "ignorePatterns": [
+    ".next",
+    "out",
+    "build",
+    "coverage",
+    "next-env.d.ts",
+    "pnpm-lock.yaml",
+    "*.md"
+  ]
+}

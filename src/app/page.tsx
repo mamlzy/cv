@@ -1,9 +1,9 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { educations, projects, skills, socialMedias, works } from '@/data';
-import { GlobeIcon } from 'lucide-react';
+import { IconWorld } from '@tabler/icons-react';
 import Me from 'public/me.jpeg';
 
+import { educations, projects, skills, socialMedias, works } from '@/data';
 import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button';
@@ -16,7 +16,7 @@ export default function Home() {
         <div className='flex items-center justify-between gap-x-2'>
           <div className='flex-1 space-y-1.5'>
             <h1 className='text-2xl font-bold'>Imam Alfarizi Syahputra</h1>
-            <p className='max-w-md text-pretty font-mono text-sm text-muted-foreground'>
+            <p className='max-w-md font-mono text-sm text-pretty text-muted-foreground'>
               Full Stack Developer with a passion for staying updated with the
               latest technologies.
             </p>
@@ -26,7 +26,7 @@ export default function Home() {
                 target='_blank'
                 className='flex items-center hover:underline'
               >
-                <GlobeIcon className='mr-1 size-3' /> Depok, Jawa Barat,
+                <IconWorld className='mr-1 size-3' /> Depok, Jawa Barat,
                 Indonesia
               </Link>
             </p>
@@ -50,19 +50,16 @@ export default function Home() {
           <Image
             src={Me}
             alt=''
-            width='0'
-            height='0'
-            sizes='100vw'
+            sizes='112px'
             placeholder='blur'
             className='size-28 rounded-xl object-cover'
-            quality={100}
           />
         </div>
 
         {/* About */}
         <section className='space-y-3'>
           <h2 className='text-xl font-bold'>About</h2>
-          <p className='text-pretty font-mono text-sm text-muted-foreground'>
+          <p className='font-mono text-sm text-pretty text-muted-foreground'>
             I am Full Stack Developer specializing in JavaScript/TypeScript
             technologies. My expertise lies in using modern frameworks like
             Next.js/React for front-end development and Node.js for back-end
@@ -93,12 +90,12 @@ export default function Home() {
                     </Badge>
                   ))}
                 </h3>
-                <span className='text-sm tabular-nums text-muted-foreground'>
+                <span className='text-sm text-muted-foreground tabular-nums'>
                   {work.start} - {work.end || 'Present'}
                 </span>
               </div>
               <h4 className='font-mono text-sm leading-none'>{work.role}</h4>
-              <p className='mt-2 text-pretty font-mono text-xs text-muted-foreground'>
+              <p className='font-mono text-xs text-pretty text-muted-foreground'>
                 {work.description}
               </p>
             </div>
@@ -112,11 +109,11 @@ export default function Home() {
             <div key={education.school} className='space-y-1.5'>
               <div className='flex items-center justify-between'>
                 <h3 className='space-x-1 font-semibold'>{education.school}</h3>
-                <span className='text-sm tabular-nums text-muted-foreground'>
+                <span className='text-sm text-muted-foreground tabular-nums'>
                   {education.start} - {education.end || 'Present'}
                 </span>
               </div>
-              <p className='mt-2 text-pretty font-mono text-xs text-muted-foreground'>
+              <p className='font-mono text-xs text-pretty text-muted-foreground'>
                 {education.description}
               </p>
             </div>

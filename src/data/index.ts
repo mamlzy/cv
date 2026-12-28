@@ -103,7 +103,7 @@ export const projects = [
     description:
       'Warehouse management system for tracking inventory, orders and logistics.',
     techStacks: [
-      'Frontend Developer',
+      'Full Stack Developer',
       'TypeScript',
       'TanStack Start',
       'Node.js',
@@ -113,8 +113,13 @@ export const projects = [
     title: 'LMS',
     url: null,
     description:
-      'Logistics management system, offered to companies as a private B2B SaaS product.',
-    techStacks: ['TypeScript', 'TanStack Start', 'Node.js'],
+      'Logistics management system for managing shipments, deliveries and fleets.',
+    techStacks: [
+      'Full Stack Developer',
+      'TypeScript',
+      'TanStack Start',
+      'Node.js',
+    ],
   },
   {
     title: 'Trello Clone',

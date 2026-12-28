@@ -103,7 +103,7 @@ export const projects = [
     description:
       'Warehouse management system for tracking inventory, orders and logistics.',
     techStacks: [
-      'Frontend Developer',
+      'Full Stack Developer',
       'TypeScript',
       'TanStack Start',
       'Node.js',

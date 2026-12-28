@@ -4,6 +4,7 @@ import { IconWorld } from '@tabler/icons-react';
 import Me from 'public/me.jpeg';
 
 import { educations, projects, skills, socialMedias, works } from '@/data';
+import { personJsonLd } from '@/lib/site';
 import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button';
@@ -11,6 +12,12 @@ import { buttonVariants } from '@/components/ui/button';
 export default function Home() {
   return (
     <main className='p-4 md:p-16'>
+      <script
+        type='application/ld+json'
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(personJsonLd).replaceAll('<', '\\u003c'),
+        }}
+      />
       <section className='mx-auto max-w-2xl space-y-8'>
         {/* Me */}
         <div className='flex items-center justify-between gap-x-2'>
@@ -49,7 +56,8 @@ export default function Home() {
           </div>
           <Image
             src={Me}
-            alt=''
+            alt='Portrait of Imam Alfarizi Syahputra'
+            preload
             sizes='112px'
             placeholder='blur'
             className='size-28 rounded-xl object-cover'

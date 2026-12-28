@@ -2,13 +2,28 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 
+import { site } from '@/lib/site';
+
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title:
-    'Imam Alfarizi Syahputra - Full Stack Developer with a passion for staying updated with the latest technologies',
-  description:
-    'Full Stack Developer specializing in JavaScript/TypeScript technologies. My expertise lies in using modern frameworks like Next.js/React for front-end development and Node.js for back-end solutions.',
+  metadataBase: new URL(site.url),
+  title: site.title,
+  description: site.description,
+  authors: [{ name: site.name, url: site.url }],
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'profile',
+    url: '/',
+    siteName: site.name,
+    title: site.title,
+    description: site.description,
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    creator: '@mamlzy',
+  },
 };
 
 export default function RootLayout({

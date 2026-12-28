@@ -67,7 +67,7 @@ export const educations = [
   {
     school: 'Indraprasta PGRI University',
     start: '2022',
-    end: null,
+    end: '2026',
     description: "Bachelor's degree in Informatics Engineering.",
   },
   {

@@ -1,10 +1,9 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ImageResponse } from 'next/og';
-import { IconWorld } from '@tabler/icons-react';
+import { IconMapPin, IconWorld } from '@tabler/icons-react';
 import sharp from 'sharp';
 
-import { socialMedias } from '@/data';
 import { site } from '@/lib/site';
 
 export const alt = site.title;
@@ -92,23 +91,16 @@ export default function OpenGraphImage() {
           color: colors.muted,
         }}
       >
-        <div style={{ display: 'flex', gap: 12 }}>
-          {socialMedias.map((social) => (
-            <div
-              key={social.url}
-              style={{
-                width: 68,
-                height: 68,
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                border: `2px solid ${colors.border}`,
-                borderRadius: 14,
-              }}
-            >
-              <social.Icon size={36} color={colors.muted} />
-            </div>
-          ))}
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 12,
+            fontSize: 32,
+          }}
+        >
+          <IconMapPin size={34} color={colors.muted} />
+          Depok, Indonesia
         </div>
         <div
           style={{

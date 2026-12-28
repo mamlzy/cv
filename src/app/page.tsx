@@ -4,7 +4,7 @@ import { IconWorld } from '@tabler/icons-react';
 import Me from 'public/me.jpeg';
 
 import { educations, projects, skills, socialMedias, works } from '@/data';
-import { personJsonLd } from '@/lib/site';
+import { personJsonLd, site } from '@/lib/site';
 import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button';
@@ -24,8 +24,7 @@ export default function Home() {
           <div className='flex-1 space-y-1.5'>
             <h1 className='text-2xl font-bold'>Imam Alfarizi Syahputra</h1>
             <p className='max-w-md font-mono text-sm text-pretty text-muted-foreground'>
-              Full Stack Developer with a passion for staying updated with the
-              latest technologies.
+              {site.tagline}
             </p>
             <p className='text-xs text-muted-foreground'>
               <Link

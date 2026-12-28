@@ -6,6 +6,8 @@ export const site = {
   name: 'Imam Alfarizi Syahputra',
   jobTitle: 'Full Stack Developer',
   title: 'Imam Alfarizi Syahputra - Full Stack Developer',
+  tagline:
+    'Full Stack Developer with a passion for staying updated with the latest technologies.',
   description:
     'Full Stack Developer in Depok, Indonesia, building web applications with TypeScript, Next.js, React and Node.js. See my work experience, skills and projects.',
 };

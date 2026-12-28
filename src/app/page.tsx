@@ -50,12 +50,9 @@ export default function Home() {
           <Image
             src={Me}
             alt=''
-            width='0'
-            height='0'
-            sizes='100vw'
+            sizes='112px'
             placeholder='blur'
             className='size-28 rounded-xl object-cover'
-            quality={100}
           />
         </div>
 

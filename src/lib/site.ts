@@ -7,9 +7,9 @@ export const site = {
   jobTitle: 'Full Stack Developer',
   title: 'Imam Alfarizi Syahputra - Full Stack Developer',
   tagline:
-    'Full Stack Developer with a passion for staying updated with the latest technologies.',
+    'Full Stack Developer building web apps with TypeScript, TanStack Start and Next.js.',
   description:
-    'Full Stack Developer in Depok, Indonesia, building web applications with TypeScript, Next.js, React and Node.js. See my work experience, skills and projects.',
+    'Full Stack Developer in Depok, Indonesia, building web applications with TypeScript, React, TanStack Start, Next.js and Node.js. See my work and projects.',
 };
 
 export const personJsonLd = {

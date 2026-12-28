@@ -67,12 +67,12 @@ export default function Home() {
         <section className='space-y-3'>
           <h2 className='text-xl font-bold'>About</h2>
           <p className='font-mono text-sm text-pretty text-muted-foreground'>
-            I am Full Stack Developer specializing in JavaScript/TypeScript
-            technologies. My expertise lies in using modern frameworks like
-            Next.js/React for front-end development and Node.js for back-end
-            solutions. I am passionate about staying updated with the latest
-            technologies to deliver high-quality and innovative web
-            applications.
+            I build web applications end to end with TypeScript and React. I use
+            TanStack Start for B2B SaaS products like warehouse and logistics
+            management systems, and Next.js for company websites where SEO
+            matters. On the back end I work with Node.js and SQL. I have worked
+            as a Full Stack Developer since 2022, taking projects from concept
+            to production.
           </p>
         </section>
 
@@ -168,7 +168,7 @@ export default function Home() {
                   </p>
                 </div>
                 <div className='mt-2 flex flex-wrap gap-1'>
-                  {project.techtStacks.map((stack) => (
+                  {project.techStacks.map((stack) => (
                     <Badge
                       key={stack}
                       variant='secondary'

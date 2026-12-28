@@ -14,12 +14,12 @@ export const socialMedias = [
     url: 'mailto:imam.alfarizi.777@gmail.com',
   },
   {
-    title: 'Github',
+    title: 'GitHub',
     Icon: IconBrandGithub,
     url: 'https://github.com/mamlzy',
   },
   {
-    title: 'Gitlab',
+    title: 'GitLab',
     Icon: IconBrandGitlab,
     url: 'https://gitlab.com/mamlzy',
   },
@@ -49,7 +49,7 @@ export const works = [
     start: '2022',
     end: null,
     description:
-      'Designed and implemented scalable and efficient web applications from concept to production using Next.js/React.js for front-end and Node.js for back-end.',
+      'Design and build web applications from concept to production: B2B SaaS products with TanStack Start, company websites with Next.js, and Node.js on the back end.',
   },
   {
     company: 'Automate.id',
@@ -59,7 +59,7 @@ export const works = [
     start: '2020',
     end: '2021',
     description:
-      'I focused on front-end development tasks and gained practical experience creating projects using Vue.js.',
+      'Worked on front-end development with Vue.js and gained hands-on experience building projects.',
   },
 ];
 
@@ -75,14 +75,16 @@ export const educations = [
     start: '2018',
     end: '2021',
     description:
-      'Studied software engineering with a focus on programming and software development.',
+      'Software engineering, with a focus on programming and application development.',
   },
 ];
 
 export const skills = [
-  'Javascript',
-  'Typescript',
-  'React.js/Next.js',
+  'TypeScript',
+  'JavaScript',
+  'React',
+  'TanStack Start',
+  'Next.js',
   'Node.js',
   'SQL',
 ];
@@ -92,21 +94,33 @@ export const projects = [
     title: 'Inspiry',
     url: 'https://www.inspiryconsultant.com',
     description:
-      'A business consultant company website included a tracking certification feature.',
-    techtStacks: ['Full Stack Developer', 'Typescript', 'Next.js', 'Node.js'],
+      'Company website for a business consultancy, with a certification tracking feature.',
+    techStacks: ['Full Stack Developer', 'TypeScript', 'Next.js', 'Node.js'],
   },
   {
     title: 'WMS',
     url: 'https://wms.neelo.id',
     description:
-      'A warehouse management system for efficient inventory tracking, orders, and logistics.',
-    techtStacks: ['Frontend Developer', 'Typescript', 'Next.js', 'Node.js'],
+      'Warehouse management system for tracking inventory, orders and logistics.',
+    techStacks: [
+      'Frontend Developer',
+      'TypeScript',
+      'TanStack Start',
+      'Node.js',
+    ],
+  },
+  {
+    title: 'LMS',
+    url: null,
+    description:
+      'Logistics management system, offered to companies as a private B2B SaaS product.',
+    techStacks: ['TypeScript', 'TanStack Start', 'Node.js'],
   },
   {
     title: 'Trello Clone',
     url: null,
     description:
-      'A Trello-inspired web app for streamlined task management and collaboration.',
-    techtStacks: ['Side Project', 'Typescript', 'Next.js'],
+      'Trello-inspired web app for task management and collaboration.',
+    techStacks: ['Side Project', 'TypeScript', 'Next.js'],
   },
 ];
